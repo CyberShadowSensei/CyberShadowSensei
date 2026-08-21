@@ -1,6 +1,6 @@
 # SHRIYUKT GUPTA
 **Software Engineer — Systems, Automation & Edge AI**
-Dehradun, India | +91 94120 47564 | shriyuktgupta@gmail.com | github.com/CyberShadowSensei | linkedin.com/in/shriyukt
+Dehradun, India | +91 94120 47564 | shriyuktgupta@gmail.com | [GitHub](https://github.com/CyberShadowSensei) | [LinkedIn](https://linkedin.com/in/shriyukt)
 
 ---
 
