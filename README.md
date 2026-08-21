@@ -1,22 +1,23 @@
 <div align="center">
 
-# ⚡ CyberShadowSensei 
-> *"Engineering at the edge of chaos and order."*
+# Shriyukt Gupta (CyberShadowSensei)
+> "Engineering at the edge of chaos and order."
 
-<a href="https://cybershadowsensei.github.io/CyberShadowSensei/"><img src="https://img.shields.io/badge/-Launch_Interactive_Terminal-000000?style=for-the-badge&logo=terminal&logoColor=4CAF50" alt="Launch Interactive Terminal" /></a>
+**[Access Interactive Terminal UI](https://cybershadowsensei.github.io/CyberShadowSensei/)**
 
-<br><br>
+<br>
 
-<!-- Hover over the elements in the SVG below for real-time CSS interactivity! -->
-<img src="./interactive.svg" alt="Interactive System Overview" />
+### Who I Am
+Systems-focused Software Engineer specializing in deploying AI to the edge, multimodal processing, and building scalable full-stack applications.
 
-<br><br>
+### What I Do
+I build things that see, hear, and think for themselves. From patented smart glasses for the visually impaired to autonomous delivery rovers and enterprise generative-AI platforms. I gravitate toward problems where hardware, software, and a deadline all collide.
 
-### // INSPECT_SUBSYSTEMS
-
-<a href="https://github.com/CyberShadowSensei/real-lies"><img src="https://img.shields.io/badge/1._Misinformation_Detection_(real--lies)-111111?style=for-the-badge&logo=fastapi&logoColor=white" /></a> <br><br>
-<a href="https://github.com/CyberShadowSensei/capsule-corp"><img src="https://img.shields.io/badge/2._Enterprise_QA_(capsule--corp)-111111?style=for-the-badge&logo=python&logoColor=white" /></a> <br><br>
-<a href="https://github.com/CyberShadowSensei/nexus-ticket"><img src="https://img.shields.io/badge/3._Autonomous_Support_(nexus--ticket)-111111?style=for-the-badge&logo=javascript&logoColor=white" /></a>
+### What I Have Done
+- [real-lies](https://github.com/CyberShadowSensei/real-lies) (Veritas: Multimodal Deepfake Detector)
+- [capsule-corp](https://github.com/CyberShadowSensei/capsule-corp) (Enterprise QA & LangGraph Orchestration)
+- [nexus-ticket](https://github.com/CyberShadowSensei/nexus-ticket) (Autonomous Support Ticket Clustering)
+- [Project-Manager-AI-Agent](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent) (Autonomous Task Planning Agent)
 
 <br><br>
 
