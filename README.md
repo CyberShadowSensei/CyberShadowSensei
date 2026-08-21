@@ -41,8 +41,8 @@ Systems Engineer at **Hydroagrix AI** -- deploying computer vision models to Ras
 ### Hackathons
 
 - **Winner**: Escape Da Vinci Hackathon (2026) – Built "Veritas," a multimodal deepfake detector in 24 hours.
-- **Winner**: INNOVEX Hackathon London (2026) – Shipped a live deployment of the Autonomous PM AI Agent.
-- **Finalist**: GraphETHon 2.0 (Rebuilt smart-glasses core on ESP32 during the event).
+- **Winner**: INNOVEX Hackathon Tara Infotech London (2026) – Shipped a live deployment of the Autonomous PM AI Agent.
+- **Finalist**: GraphETHon 2.0 (Rebuilt smart-glasses core on ESP32 during the event) & TechSprint 2025.
 
 ---
 
