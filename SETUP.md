@@ -234,19 +234,31 @@ gh api repos/CyberShadowSensei/spectra-yolo-api/contents/README.md `
 
 ---
 
-## STEP 9 — Pin the 6 Best Repos
+## STEP 9 — Pin the 6 Best Repos (Ranked by Technical Complexity & Production Readiness)
 
 GitHub pinning requires the web UI (the API doesn't support it without GraphQL):
 
 1. Go to https://github.com/CyberShadowSensei
 2. Click **"Customize your pins"**
-3. Pin these 6 (in order):
-   - `capsule-corp`
-   - `real-lies`
-   - `nexus-ticket`
-   - `spectra`
-   - `contextAI`
-   - `Project-Manager-AI-Agent`
+3. Select and order these 6 repositories:
+
+   1. **`real-lies` (TruthLens)** — *Rank #1*
+      - **Why:** Highest technical complexity (Multimodal AI: Video, Audio, Image & Text). Combines Vision Transformers, Whisper STT, Groq/OpenRouter LLM pipelines, FastAPI, and React.
+
+   2. **`capsule-corp` (AIVOA.AI)** — *Rank #2*
+      - **Why:** Enterprise production readiness. Built with LangGraph state graphs, EasyOCR document extraction, Groq LLM workflows, Docker Compose, and a polished React/Redux editorial UI.
+
+   3. **`nexus-ticket`** — *Rank #3*
+      - **Why:** Production AI backend architecture. Hybrid local (Ollama) + cloud (Groq) LLMs, vector-based ticket clustering, and automated routing.
+
+   4. **`spectra`** — *Rank #4*
+      - **Why:** Real-time Computer Vision & Cloud Deployment. YOLOv8 object detection microservice deployed on Azure Container Apps, paired with React smart-glasses UI.
+
+   5. **`Project-Manager-AI-Agent`** — *Rank #5*
+      - **Why:** Agentic Full-Stack TypeScript. Next.js UI, RAG knowledge base integration, structured multi-agent project workflow orchestration.
+
+   6. **`contextAI`** — *Rank #6*
+      - **Why:** Core RAG & Voice Pipeline. FAISS vector search, Whisper voice input, TTS output, persistent context memory engine.
 
 ---
 
