@@ -1,44 +1,73 @@
 # SHRIYUKT GUPTA
-**Software Engineer — Full-Stack, AI Systems & Automation**
+**Software Engineer — Systems, Automation & Edge AI**
 Dehradun, India | +91 94120 47564 | shriyuktgupta@gmail.com | github.com/CyberShadowSensei | linkedin.com/in/shriyukt
 
+---
+
 ## PROFILE
-Systems-focused Software Engineer specializing in deploying AI to the edge, multimodal processing, and building scalable full-stack applications. Proven track record of architecting hardware/software integrations under strict deadlines and delivering patented solutions. Adept at navigating ambiguity to ship robust systems across embedded, web, and cloud environments.
+Systems-focused Software Engineer specializing in deploying AI to edge devices, closed-loop automation, and scalable full-stack applications. Proven track record of architecting hardware/software integrations, custom calibration systems, and patented solutions under strict deadlines. Adept at engineering robust, self-healing code across embedded, web, and cloud environments.
+
+---
 
 ## TECHNICAL SKILLS
-- **Languages & Web:** JavaScript/TypeScript, Python, React, Node.js (MERN), REST APIs, WebSockets
-- **AI/ML:** Computer Vision (YOLOv8), GenAI (LLaMA-3, Groq), NLP, RAG pipelines, Vector DBs (ChromaDB), Whisper (STT), LangChain
-- **Systems & Edge:** Raspberry Pi, ESP32/ESP8266, ROS2 & SLAM robotics, IoT, Edge Model Deployment, Docker, Linux, Azure
-- **Tools & Data:** Git/GitHub, SQL/NoSQL, Vector Databases, CI/CD Cloud Pipelines
+* **Languages & Web:** JavaScript/TypeScript, Python, React, Next.js, Node.js, FastAPI, REST APIs, WebSockets
+* **AI/ML:** Computer Vision (YOLOv8, YOLOv8-cls), GenAI (LLaMA-3, Groq), RAG pipelines, Vector Search (FAISS, ChromaDB), Whisper STT, LangChain, LangGraph
+* **Systems & Edge:** Compute Module 4 (CM4), Seeed reTerminal, Raspberry Pi, ESP32, ROS2 & SLAM, I2C, GPIO, L298N drivers, Docker, Linux
+* **Tools & Data:** Git/GitHub, SQLite, SQL/NoSQL, CI/CD pipelines, shell scripting
+
+---
 
 ## EXPERIENCE
 
-**Systems Engineer** | *Hydroagrix AI* | 2025 – Present
-- Engineered a multi-class plant-growth computer vision model by consolidating 3 disparate agricultural datasets, achieving real-time inference at **[15 FPS]** with **[92%]** accuracy.
-- Deployed ML models directly to Raspberry Pi and ESP32 edge devices, completely eliminating cloud-latency and reducing round-trip inference time by **[100%]**.
-- Spearheaded end-to-end hardware/software integration for a 2-person startup, implementing sensor calibration protocols that reduced environmental data noise by **[35%]**.
-- Architecting an autonomous ROS2/SLAM delivery rover using RPLIDAR S2 and RealSense D435i, projected to automate field logistics and reduce manual data collection time by **[15 hours/week]**.
+### Systems Engineer | Hydroagrix AI
+*2025 – Present*
+* **Closed-Loop Dosing Engine**: Engineered the PRANA-1 automated pH and EC controller on Raspberry Pi CM4 (reTerminal) and Grove Base HAT using direct I2C/GPIO control.
+* **Self-Learning Dosing**: Programmed a self-learning dosing algorithm that measures sensor deltas against mathematical predictions to dynamically calibrate pump flow rate models.
+* **Sensor Calibration**: Implemented piecewise linear calibrations and Nernst equation temperature compensation for analog pH and EC probe inputs.
+* **Telemetry & Automation**: Developed the Python backend and React frontend dashboard, enabling live telemetry updates over WebSockets and manual hardware overrides.
+* **Fault Tolerance**: Designed a 4-tier temperature sensor fallback chain (DS18B20 -> DHT22 + offset -> Manual -> 25°C default) preventing automated dosing loop failures.
+* **Edge AI Integration**: Deployed a YOLOv8 stage-detection model on-device to classify crop growth phases and monitor leaf coverage at 20 FPS.
 
-**Software Systems & Automation Intern** | *Vijit Law Firm* | 2024
-- Designed and built a SQL-based automation system for case and document workflows, directly gathering stakeholder requirements to draft technical specifications.
-- Accelerated document retrieval and case tracking, saving the firm an estimated **[10 hours of manual administrative work per week]**.
+### Software Systems & Automation Intern | Vijit Law Firm
+*2024*
+* **Workflow Automation**: Built a relational SQL case database and document indexing pipeline, saving over 10 hours of manual administrative searching per week.
+* **Stakeholder Specs**: Translated administrative bottlenecks into clear technical specifications, designing intuitive dashboards for legal case tracking.
 
-**Robotics Bootcamp Lead & Mentor** | *TBI-GEU "Build Your Own Bot"* | June 2026
-- Mentored two 4-person teams of beginners through a 3-day sprint to successfully build AI-powered surveillance tools and autonomous fire-detecting robots.
-- Guided 100% of participants to deliver working end-to-end demos featuring ROS, Raspberry Pi, Arduino, and real-time cloud alerting.
+### Robotics Bootcamp Lead & Mentor | TBI-GEU "Build Your Own Bot"
+*2026*
+* **Hands-on Mentorship**: Guided beginner teams through a 3-day hardware sprint, teaching integration of ROS, Arduino, and real-time sensor processing.
+* **100% Success Rate**: Mentored participants to build working, end-to-end autonomous fire-detecting and surveillance robot demos.
+
+---
 
 ## SELECTED PROJECTS
-- **Smart Glasses for Accessibility (AI Lead):** Built low-cost smart glasses utilizing on-device vision/NLP to assist hearing- and visually-impaired users. Optimized the SBC OS and wrote a custom communication layer to meet strict real-time latency constraints. *(Published Indian Patent App No. 202611011625)*
-- **Personal Memory Core (PMC):** Developed a multimodal RAG "second brain" assistant fusing Whisper STT, Moondream vision, and ChromaDB. Implemented local-first privacy safeguards and a live Pyvis knowledge-graph visualizer.
-- **Autonomous PM AI Agent:** Engineered an AI agent (React 19, Node.js, Groq Llama-3) that ingests project docs via RAG, tracks execution health, and auto-generates dependency-mapped task plans. 
-- **NexusAI Ticket Studio:** Architected an enterprise support platform that clusters tickets by intent and auto-generates resolution SOPs, featuring a deterministic generative-AI fallback engine (Ollama, Groq) for high availability.
+
+### spectra — Smart Glasses for Accessibility
+* **On-Device Assistive CV**: Co-authored a wearable system providing real-time vision alerts and voice captions to assist visually- and hearing-impaired users.
+* **Hardware Optimization**: Built on an embedded single-board computer, optimizing the OS and writing a custom low-latency communication layer.
+* *Patent Published (2026, Indian Patent Application No. 202611011625)*
+
+### contextAI — Multimodal Memory Core
+* **Multimodal RAG**: Created a local-first second-brain application uniting Whisper STT, Moondream vision, and FAISS vector retrieval to index conversational history.
+* **Visual Graph**: Built a live knowledge-graph visualizer representing conceptual links between indexed memories.
+
+### Project-Manager-AI-Agent — Autonomous Project Planner
+* **Agentic Orchestration**: Designed a task-planning agent that ingests project charters and source documents via RAG, analyzes health, and generates dependency-mapped plans.
+* *Winner of INNOVEX London Hackathon (2026)*
+
+### nexus-ticket — Support Ticket Studio
+* **Intent Clustering**: Built an enterprise support dashboard clustering incoming tickets and auto-generating step-by-step SOPs via Ollama and Groq.
+
+---
 
 ## ACHIEVEMENTS
-- **Patent Published (2026):** Wearable Accessibility System with On-Device Processing for Hearing and Visual Assistance (App No. 202611011625).
-- **Winner:** Escape Da Vinci Hackathon (2026) – Built "Veritas," a multimodal deepfake detector in 24 hours.
-- **Winner:** INNOVEX Hackathon London (2026) – Shipped a live deployment of the Autonomous PM AI Agent.
-- **Selected Cohort Member:** IVI Ventures Cohort 3, ISB Hyderabad. Pitched the smart-glasses venture directly to investors and the CEO of the Atal Incubation Centre.
-- **Top 15 Finalist:** TechSprint 48 (Out of 1,792+ teams) & GraphETHon 2.0 (Rebuilt smart-glasses core on ESP32 during the event).
+* **Patent Published (2026)**: Wearable Accessibility System with On-Device Processing for Hearing and Visual Assistance (App No. 202611011625).
+* **Winner**: Escape Da Vinci Hackathon (2026) – Built "Veritas," a multimodal deepfake detector in 24 hours.
+* **Winner**: INNOVEX Hackathon London (2026) – Shipped a live deployment of the Autonomous PM AI Agent.
+* **Selected Cohort Member**: IVI Ventures Cohort 3, ISB Hyderabad. Pitched smart-glasses venture directly to investors and CEO of Atal Incubation Centre.
+* **Top 15 Finalist**: TechSprint 48 & GraphETHon 2.0 (Rebuilt smart-glasses core on ESP32 during the event) & TechSprint 2025.
+
+---
 
 ## EDUCATION
-**Bachelor of Computer Applications (BCA)** | *Graphic Era Deemed to be University* | (2023 – 2026)
+* **Bachelor of Computer Applications (BCA)** | Graphic Era Deemed to be University | *2023 – 2026*
