@@ -1,0 +1,67 @@
+name: "Seed Automaton from Issue Comment"
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  seed:
+    # Only run if the comment starts with "seed:" (case-insensitive)
+    if: |
+      startsWith(github.event.comment.body, 'seed:') ||
+      startsWith(github.event.comment.body, 'Seed:') ||
+      startsWith(github.event.comment.body, 'SEED:')
+
+    name: "Reset automaton with new seed pattern"
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write   # push updated state
+      issues: write     # react to the comment
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install pillow
+
+      - name: Parse seed and reset automaton
+        env:
+          SEED_COMMENT: ${{ github.event.comment.body }}
+        run: python seed.py "$SEED_COMMENT"
+
+      - name: Commit and push new state
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automaton.png state.json README.md
+          SEED=$(python -c "import json; print(json.load(open('state.json'))['seed_pattern'][:20])")
+          git commit -m "feat(automaton): reseed with pattern '${SEED}...'"
+          git push
+
+      # React with 🚀 to let the commenter know it worked
+      - name: React to comment with rocket
+        uses: peter-evans/create-or-update-comment@v4
+        with:
+          comment-id: ${{ github.event.comment.id }}
+          reactions: rocket
+
+      # Post a reply confirming the new seed
+      - name: Post confirmation reply
+        uses: peter-evans/create-or-update-comment@v4
+        with:
+          issue-number: ${{ github.event.issue.number }}
+          body: |
+            **Automaton reseeded!** 🧬
+
+            The Rule 110 grid has been reset to generation 0 with your pattern.
+            It will auto-evolve every 6 hours. Watch the [README](../../blob/main/README.md) update!
+
+            > *"Computation emerges from the simplest possible rules."* — Matthew Cook

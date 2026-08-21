@@ -1,0 +1,46 @@
+name: "Evolve Rule 110 Automaton"
+
+on:
+  # Run every 6 hours automatically
+  schedule:
+    - cron: "0 */6 * * *"
+  # Allow manual trigger from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  evolve:
+    name: "Advance one generation"
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write   # needed to push the updated README/PNG/state
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install pillow
+
+      - name: Run Rule 110 engine (advance one generation)
+        run: python engine.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automaton.png state.json README.md
+          # Only commit if there are actual changes
+          if git diff --staged --quiet; then
+            echo "No changes to commit (automaton in steady state)"
+          else
+            GEN=$(python -c "import json; print(json.load(open('state.json'))['generation'])")
+            git commit -m "chore(automaton): advance Rule 110 to generation ${GEN}"
+            git push
+          fi
