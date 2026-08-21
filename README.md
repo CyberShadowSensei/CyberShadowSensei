@@ -4,9 +4,9 @@
 
 <p align="center">
   <code>Dehradun, India</code>&nbsp;&nbsp;&nbsp;
-  <a href="resume.pdf">Resume (PDF)</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/CyberShadowSensei/CyberShadowSensei/raw/main/resume.pdf">Resume (PDF)</a>&nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/shriyukt">LinkedIn</a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:shriyuktgupta@gmail.com">Email</a>
+  <a href="mailto:shriyuktgupta@gmail.com">shriyuktgupta@gmail.com</a>
 </p>
 
 ---
