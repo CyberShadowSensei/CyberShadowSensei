@@ -1,192 +1,59 @@
-```
-cyber@shadowsensei:~$
-```
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C9D1D9&center=true&vCenter=true&repeat=false&random=false&width=600&lines=Shriyukt+Gupta;Systems+Engineer+%7C+AI%2FML+%7C+Edge+AI;I+build+things+that+see%2C+hear%2C+and+think."/></a>
+</p>
 
-<details open>
-<summary><code>$ whoami</code></summary>
+<p align="center">
+  <code>Dehradun, India</code>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/CyberShadowSensei">GitHub</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/shriyukt">LinkedIn</a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:shriyuktgupta@gmail.com">Email</a>
+</p>
 
-```
+---
 
-Shriyukt Gupta
-────────────────────────────────────────
-Systems Engineer
-AI/ML  |  Edge AI  |  Full-Stack
-Dehradun, India
+### Currently
 
-Currently building:
-> Intelligent systems that connect
-> software with the physical world.
+Systems Engineer at **Hydroagrix AI** -- deploying computer vision models to Raspberry Pi and ESP32 edge devices, building an autonomous ROS2/SLAM rover, and running the full technical stack as the sole engineer at an early-stage agri-tech startup.
 
-```
+---
 
-</details>
+### Projects
 
-<details>
-<summary><code>$ tree projects/</code></summary>
+| Repository | What it does | Stack |
+|:-----------|:-------------|:------|
+| [real-lies](https://github.com/CyberShadowSensei/real-lies) | Multimodal deepfake detector across text, audio, video | FastAPI, React, Groq, Whisper |
+| [capsule-corp](https://github.com/CyberShadowSensei/capsule-corp) | Enterprise QA with LangGraph orchestration + OCR | Python, LangGraph, Docker |
+| [spectra](https://github.com/CyberShadowSensei/spectra) | Real-time CV for accessibility (smart glasses) | YOLOv8, Azure, React |
+| [PM AI Agent](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent) | Agentic project manager with RAG + task planning | TypeScript, Next.js, LangChain |
+| [nexus-ticket](https://github.com/CyberShadowSensei/nexus-ticket) | Ticket clustering + auto-generated SOPs | JavaScript, Ollama, RAG |
+| [contextAI](https://github.com/CyberShadowSensei/contextAI) | Multimodal second-brain with voice + knowledge graph | Python, FAISS, Whisper |
 
-```
-projects/
-├── real-lies           Multimodal Misinformation Detection
-├── capsule-corp        Enterprise QA Platform (LangGraph)
-├── spectra             Accessibility + Real-Time Computer Vision
-├── nexus-ticket        Autonomous Support + Ticket Clustering
-├── pm-ai-agent         AI Project Manager + Agentic Workflows
-└── contextAI           Contextual AI + Memory Engine + Voice
-```
+---
 
-<details>
-<summary><code>$ cat projects/real-lies.txt</code></summary>
+### Highlights
 
 ```
-real-lies -- Multimodal Misinformation Detection
-Stack: FastAPI, React, Groq, OpenRouter, Whisper
-
-A fact-checking system combining Vision LLMs, Whisper,
-LLaMA-3.3-70B, and the Google Fact Check API to flag
-deepfakes across text, audio, and video.
-
-Winner: Escape Da Vinci Hackathon 2026.
-```
-[View Repository](https://github.com/CyberShadowSensei/real-lies)
-
-</details>
-
-<details>
-<summary><code>$ cat projects/capsule-corp.txt</code></summary>
-
-```
-capsule-corp -- Enterprise QA Platform
-Stack: Python, LangGraph, EasyOCR, Groq, Docker
-
-Enterprise QA platform with LangGraph orchestration.
-Ingests documents via OCR and RAG pipelines to answer
-complex multi-hop questions over large corpora.
-```
-[View Repository](https://github.com/CyberShadowSensei/capsule-corp)
-
-</details>
-
-<details>
-<summary><code>$ cat projects/spectra.txt</code></summary>
-
-```
-spectra -- Accessibility + Real-Time Computer Vision
-Stack: YOLOv8, Azure Apps, React, FastAPI
-
-Real-time computer vision system for accessibility.
-Detects objects and hazards to assist visually impaired
-users. Deployed on Azure with a React frontend.
-```
-[View Repository](https://github.com/CyberShadowSensei/spectra)
-
-</details>
-
-<details>
-<summary><code>$ cat projects/nexus-ticket.txt</code></summary>
-
-```
-nexus-ticket -- Autonomous Support + Ticket Clustering
-Stack: JavaScript, Ollama, Groq, RAG, Vector Search
-
-Enterprise support-ticket platform that clusters tickets
-by intent and auto-generates resolution SOPs across 5 domains.
-Deterministic generative-AI fallback for high availability.
-```
-[View Repository](https://github.com/CyberShadowSensei/nexus-ticket)
-
-</details>
-
-<details>
-<summary><code>$ cat projects/pm-ai-agent.txt</code></summary>
-
-```
-pm-ai-agent -- AI Project Manager + Agentic Workflows
-Stack: TypeScript, Next.js, React 19, MongoDB, LangChain, Groq
-
-AI agent that ingests project docs via RAG, tracks execution
-health, and auto-generates dependency-mapped task plans.
-
-Winner: INNOVEX Hackathon 2026 (London).
-```
-[View Repository](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent)
-
-</details>
-
-<details>
-<summary><code>$ cat projects/contextAI.txt</code></summary>
-
-```
-contextAI -- Contextual AI + Memory Engine + Voice
-Stack: Python, FAISS, Whisper, Voice I/O
-
-Multimodal RAG "second brain" assistant.
-Fuses speech-to-text, vision, and vector retrieval
-with local-first privacy and a knowledge-graph visualizer.
-```
-[View Repository](https://github.com/CyberShadowSensei/contextAI)
-
-</details>
-
-</details>
-
-<details>
-<summary><code>$ cat experience.txt</code></summary>
-
-```
-Systems Engineer | Hydroagrix AI | 2025 - Present
-  - Engineered a multi-class plant-growth CV model across 3 datasets
-  - Deployed ML models to Raspberry Pi and ESP32 edge devices
-  - Sole technical hire: own model dev, edge deploy, and HW integration
-  - Architecting an autonomous ROS2/SLAM delivery rover
-
-Software Systems & Automation Intern | Vijit Law Firm | 2024
-  - Built a SQL-based automation system for case/document workflows
-  - Gathered stakeholder requirements and translated to tech specs
-
-Robotics Bootcamp Lead & Mentor | TBI-GEU | 2026
-  - Mentored two 4-person beginner teams through a 3-day sprint
-  - 100% of participants delivered working end-to-end demos
+Patent Published    Wearable Accessibility System (2026, App No. 202611011625)
+Hackathon Winner    Escape Da Vinci 2026 -- built "Veritas" deepfake detector in 24h
+Hackathon Winner    INNOVEX London 2026 -- shipped PM AI Agent live on stage
+Selected            IVI Ventures Cohort 3, ISB Hyderabad
+Top 15 Finalist     TechSprint 48 (1,792+ teams)
 ```
 
-</details>
+---
 
-<details>
-<summary><code>$ cat achievements.txt</code></summary>
-
-```
-Patent Published (2026)
-  Wearable Accessibility System with On-Device Processing
-  App No. 202611011625
-
-Winner -- Escape Da Vinci Hackathon 2026
-  Built "Veritas", a multimodal deepfake detector in 24 hours
-
-Winner -- INNOVEX Hackathon London 2026 (Tara Infotech UK)
-  Shipped a live deployment of the Autonomous PM AI Agent
-
-Selected -- IVI Ventures Cohort 3, ISB Hyderabad
-  Pitched smart-glasses venture to investors and AIC CEO
-
-Top 15 Finalist -- TechSprint 48 (1,792+ teams)
-Finalist -- GraphETHon 2.0 (rebuilt smart-glasses on ESP32 live)
-```
-
-</details>
-
-<details>
-<summary><code>$ contact</code></summary>
+### Stack
 
 ```
-GitHub     github.com/CyberShadowSensei
-LinkedIn   linkedin.com/in/shriyukt
-Email      shriyuktgupta@gmail.com
+Languages       Python, JavaScript/TypeScript, SQL
+AI/ML           YOLOv8, LLaMA-3, Whisper, LangChain, ChromaDB, FAISS
+Edge/Hardware   Raspberry Pi, ESP32, ROS2, SLAM, RPLIDAR, RealSense
+Web             React, Next.js, Node.js, FastAPI, Docker
+Cloud           Azure, Linux, CI/CD
 ```
 
-</details>
+---
 
-<details>
-<summary><code>$ resume</code></summary>
-
-[Download Shriyukt_Gupta_Resume.pdf](https://github.com/CyberShadowSensei/CyberShadowSensei/raw/main/resume.pdf)
-
-</details>
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=CyberShadowSensei&theme=github-dark-blue&hide_border=true"/></a>
+</p>
