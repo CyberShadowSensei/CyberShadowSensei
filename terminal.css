@@ -1,108 +1,104 @@
-:root {
-    --bg-color: #0d1117;
-    --text-main: #c9d1d9;
-    --text-dim: #8b949e;
-    --text-highlight: #58a6ff;
-    --text-alert: #f85149;
-    --text-warn: #d29922;
-    --text-success: #3fb950;
-    --prompt-color: #3fb950;
-}
-
-body, html {
+*, *::before, *::after {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0d1117;
+    --text: #c9d1d9;
+    --text-dim: #6e7681;
+    --green: #3fb950;
+    --blue: #58a6ff;
+    --red: #f85149;
+    --yellow: #d29922;
+    --border: #30363d;
+}
+
+html, body {
     height: 100%;
-    background-color: var(--bg-color);
-    color: var(--text-main);
-    font-family: 'Fira Code', monospace;
-    font-size: 15px;
-    overflow: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
-.terminal-container {
-    padding: 20px;
-    height: calc(100% - 40px);
+#terminal {
+    padding: 24px;
+    height: 100%;
     overflow-y: auto;
-    scrollbar-width: thin;
-    scrollbar-color: var(--text-dim) var(--bg-color);
+    cursor: text;
 }
 
-.terminal-container::-webkit-scrollbar {
-    width: 8px;
+#terminal::-webkit-scrollbar {
+    width: 6px;
 }
-.terminal-container::-webkit-scrollbar-track {
-    background: var(--bg-color);
+
+#terminal::-webkit-scrollbar-track {
+    background: transparent;
 }
-.terminal-container::-webkit-scrollbar-thumb {
-    background: var(--text-dim);
+
+#terminal::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
 }
 
 #output {
     white-space: pre-wrap;
     word-wrap: break-word;
-    margin-bottom: 10px;
-    line-height: 1.6;
 }
 
 .input-line {
     display: flex;
     align-items: center;
-    position: relative;
+    margin-top: 4px;
 }
 
 .prompt {
-    margin-right: 10px;
-    color: var(--prompt-color);
+    color: var(--green);
+    margin-right: 8px;
     white-space: nowrap;
+    flex-shrink: 0;
 }
 
 #cmd-input {
     background: transparent;
     border: none;
-    color: var(--text-main);
-    font-family: 'Fira Code', monospace;
-    font-size: 15px;
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    line-height: 1.6;
     flex-grow: 1;
     outline: none;
-    caret-color: transparent;
+    caret-color: var(--green);
 }
 
-.cursor {
-    display: inline-block;
-    width: 9px;
-    height: 19px;
-    background-color: var(--text-main);
-    animation: blink 1s step-end infinite;
-    position: absolute;
-    left: 175px; 
+/* Output line types */
+.line { margin: 0; padding: 0; }
+.line-green { color: var(--green); }
+.line-blue { color: var(--blue); }
+.line-dim { color: var(--text-dim); }
+.line-red { color: var(--red); }
+.line-yellow { color: var(--yellow); }
+.line-bold { font-weight: 700; }
+
+.line a {
+    color: var(--blue);
+    text-decoration: none;
+}
+.line a:hover {
+    text-decoration: underline;
 }
 
-@keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
+/* Command echo */
+.cmd-echo {
+    color: var(--text);
+    margin-top: 12px;
+}
+.cmd-echo .prompt-echo {
+    color: var(--green);
 }
 
-.dim { color: var(--text-dim); }
-.highlight { color: var(--text-highlight); font-weight: bold; }
-.alert { color: var(--text-alert); }
-.warn { color: var(--text-warn); }
-.success { color: var(--text-success); }
-.dir { color: var(--text-highlight); font-weight: bold; }
-.file { color: var(--text-main); }
-
-.crt-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background: linear-gradient(
-        rgba(18, 16, 16, 0) 50%,
-        rgba(0, 0, 0, 0.25) 50%
-    );
-    background-size: 100% 4px;
-    pointer-events: none;
-    z-index: 50;
-    opacity: 0.1;
-}
+/* Sections */
+.section-gap { margin-top: 8px; }

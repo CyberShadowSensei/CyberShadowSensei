@@ -1,26 +1,65 @@
-<div align="center">
+```
+$ whoami
+```
 
-# Shriyukt Gupta (CyberShadowSensei)
-> "Engineering at the edge of chaos and order."
+```
+Shriyukt Gupta
+────────────────────────────────────────
+Systems Engineer
+AI/ML  |  Edge AI  |  Full-Stack
+Dehradun, India
 
-**[Access Interactive Terminal UI](https://cybershadowsensei.github.io/CyberShadowSensei/)**
+Currently building:
+> Intelligent systems that connect
+> software with the physical world.
+```
 
-<br>
+```
+$ tree projects/
+```
 
-### Who I Am
-Systems-focused Software Engineer specializing in deploying AI to the edge, multimodal processing, and building scalable full-stack applications.
+```
+projects/
+├── real-lies           Multimodal Misinformation Detection (FastAPI, React, Groq, Whisper)
+├── capsule-corp        Enterprise QA Platform with LangGraph Orchestration (Python, Docker)
+├── spectra             Accessibility + Real-Time Computer Vision (YOLOv8, Azure, React)
+├── nexus-ticket        Autonomous Support + Ticket Clustering (JS, Ollama, RAG)
+├── pm-ai-agent         AI Project Manager + Agentic Workflows (TypeScript, Next.js, RAG)
+└── contextAI           Contextual AI + Memory Engine + Voice (Python, FAISS, Whisper)
+```
 
-### What I Do
-I build things that see, hear, and think for themselves. From patented smart glasses for the visually impaired to autonomous delivery rovers and enterprise generative-AI platforms. I gravitate toward problems where hardware, software, and a deadline all collide.
+```
+$ cat achievements.txt
+```
 
-### What I Have Done
-- [real-lies](https://github.com/CyberShadowSensei/real-lies) (Veritas: Multimodal Deepfake Detector)
-- [capsule-corp](https://github.com/CyberShadowSensei/capsule-corp) (Enterprise QA & LangGraph Orchestration)
-- [nexus-ticket](https://github.com/CyberShadowSensei/nexus-ticket) (Autonomous Support Ticket Clustering)
-- [Project-Manager-AI-Agent](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent) (Autonomous Task Planning Agent)
+```
+Patent Published (2026)  Wearable Accessibility System (App No. 202611011625)
+Winner                   Escape Da Vinci Hackathon 2026
+Winner                   INNOVEX Hackathon London 2026 (Tara Infotech UK)
+Selected                 IVI Ventures Cohort 3, ISB Hyderabad
+Top 15 Finalist          TechSprint 48 (1,792+ teams)
+```
 
-<br><br>
+```
+$ cat experience.txt
+```
 
-*"Measure the thing, understand why it works, then ship it."*
+```
+Systems Engineer         Hydroagrix AI       2025 - Present
+Software Systems Intern  Vijit Law Firm      2024
+Robotics Bootcamp Lead   TBI-GEU             2026
+```
 
-</div>
+```
+$ contact
+```
+
+```
+GitHub     github.com/CyberShadowSensei
+LinkedIn   linkedin.com/in/shriyukt
+Email      shriyuktgupta@gmail.com
+```
+
+---
+
+> [Launch Interactive Terminal](https://cybershadowsensei.github.io/CyberShadowSensei/)
