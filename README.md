@@ -34,12 +34,12 @@ Email    →  [contact via GitHub issue]
 
 | Repository | Domain | Stack | Status |
 |---|---|---|---|
-| [capsule-corp](https://github.com/CyberShadowSensei/capsule-corp) | AI Agents · RAG · Orchestration | Python, FastAPI, Ollama, Groq | Active |
 | [real-lies](https://github.com/CyberShadowSensei/real-lies) | Misinformation Detection · Multimodal AI | FastAPI, React, Groq, OpenRouter, Whisper | Deployed |
-| [nexus-ticket](https://github.com/CyberShadowSensei/nexus-ticket) | Autonomous Support · Ticket Clustering | JS, Ollama, Groq, RAG | Deployed |
-| [spectra](https://github.com/CyberShadowSensei/spectra) | Accessibility · Computer Vision | YOLO, Azure, React, FastAPI | Deployed |
-| [contextAI](https://github.com/CyberShadowSensei/contextAI) | Contextual AI · RAG · Voice | Python, FAISS, Whisper, TTS | Deployed |
-| [Project-Manager-AI-Agent](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent) | AI-Assisted PM · Agentic UX | TypeScript, Next.js, RAG | Deployed |
+| [capsule-corp](https://github.com/CyberShadowSensei/capsule-corp) | Enterprise QA Platform · LangGraph Orchestration | Python, LangGraph, EasyOCR, Groq, Docker | Deployed |
+| [nexus-ticket](https://github.com/CyberShadowSensei/nexus-ticket) | Autonomous Support · Ticket Clustering | JS, Ollama, Groq, RAG, Vector Search | Deployed |
+| [spectra](https://github.com/CyberShadowSensei/spectra) | Accessibility · Real-Time Computer Vision | YOLOv8, Azure Apps, React, FastAPI | Deployed |
+| [Project-Manager-AI-Agent](https://github.com/CyberShadowSensei/Project-Manager-AI-Agent) | AI Project Manager · Agentic Workflows | TypeScript, Next.js, RAG, React | Deployed |
+| [contextAI](https://github.com/CyberShadowSensei/contextAI) | Contextual AI · Memory Engine · Voice | Python, FAISS, Whisper, Voice I/O | Active |
 
 ---
 
