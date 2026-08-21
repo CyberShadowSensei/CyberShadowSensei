@@ -65,7 +65,7 @@
             'Top 15 Finalist -- TechSprint 48 (1,792+ teams)',
             'Finalist -- GraphETHon 2.0 (rebuilt smart-glasses on ESP32 live)',
         ],
-        'resume.pdf': '__DOWNLOAD__',
+        'Shriyukt_Gupta_resume.pdf': '__DOWNLOAD__',
         'projects': {
             'real-lies.txt': [
                 'real-lies -- Multimodal Misinformation Detection',
@@ -327,7 +327,7 @@
         if (node === '__DOWNLOAD__') {
             printLines([
                 '',
-                'resume.pdf -- binary file.',
+                'Shriyukt_Gupta_resume.pdf -- binary file.',
                 'Use the "resume" command to download.',
                 '',
             ]);
@@ -402,9 +402,9 @@
             '',
         ], 'line-dim');
         printLines([
-            '<a href="resume.pdf" target="_blank">[Download Shriyukt_Gupta_Resume.pdf]</a>',
+            '<a href="Shriyukt_Gupta_resume.pdf" target="_blank">[Download Shriyukt_Gupta_resume.pdf]</a>',
             '',
-            '<span class="line-dim">If the file does not load, place resume.pdf in the repository root.</span>',
+            '<span class="line-dim">If the file does not load, place Shriyukt_Gupta_resume.pdf in the repository root.</span>',
             '',
         ]);
     };
