@@ -13,13 +13,13 @@ Bachelor of Computer Applications (BCA) | *2023 – 2026*
 
 ## Experience
 
-### Systems Engineer (previously Software Intern) | Hydroagrix AI
+### Systems Engineer (Founding Engineer) (previously Software Intern) | Hydroagrix AI
 *Dec 2025 – Present | Dehradun, India*
 
 - Lead architecture for backend, ML, and edge deployment, working with cross-functional stakeholders to align development with business milestones.
 - Engineered and deployed an end-to-end autonomous AI-based hydroponic dosing system integrating custom hardware, embedded control software, and dosing algorithms, successfully field-tested in a live farm environment.
 - Built an ML dosing algorithm that recalculates chemical mass balances, saving 15 hours per week and improving accuracy by 25% (average error cut from 8% to 6% over 200 batches).
-- Deployed a quantized YOLOv8 crop classifier to Raspberry Pi through automated CI/CD pipelines, sustaining 20 FPS.
+- Decoupled V4L2 camera capture from quantized YOLOv8 inference on Raspberry Pi, sustaining 20 FPS without blocking control loops.
 
 ### Software Systems & Automation Intern | Vijit Law Firm
 *Aug 2024 – Oct 2024 | Lucknow, India (Hybrid)*
