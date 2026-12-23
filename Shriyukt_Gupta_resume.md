@@ -35,33 +35,33 @@ Bachelor of Computer Applications (BCA) | *2023 – 2026*
 *FastAPI, ChromaDB, Ollama*
 
 - Engineered an on-device multimodal RAG pipeline serving as the core intelligence layer for PMC (Personal Memory Core), enabling private semantic search and context retrieval across audio transcripts, visual data, and text.
-- Built FastAPI ingestion and vector-indexing workflows backed by ChromaDB and local Ollama models, eliminating external API dependencies to enforce full on-device data privacy.
-- Tuned embedding similarity thresholds, chunking strategies, and local LLM reasoning loops to improve retrieval precision and reduce hallucinations.
+- Built an offline semantic retrieval engine indexing audio transcripts, images, and text via FastAPI, ChromaDB, and local Ollama inference with zero external API calls, eliminating external API dependencies to enforce full on-device data privacy.
+- Reduced retrieval hallucinations by tuning hybrid chunking, cosine similarity thresholds, and local LLM verification loops.
 
 ### Spectra (Smart Glasses)
 *Node.js, Express, YOLOv8 | Patent Application Published*
 
-- Built event-driven APIs for a wearable that provides low-latency object detection and live captions to visually and hearing-impaired users.
-- Integrated edge YOLOv8 inference with audio streaming, resolving concurrency bottlenecks without thermal throttling.
+- Engineered event-driven APIs for a wearable that provides low-latency object detection and live captions to visually and hearing-impaired users.
+- Decoupled edge YOLOv8 inference from concurrent audio streaming to eliminate thermal throttling on embedded hardware.
 
 ### Project-Manager-AI-Agent
 *React, LangChain, LLaMA-3, MongoDB | 1st Place, INNOVEX 2026*
 
-- Built the backend of an agent that uses RAG to turn unstructured requirements into task dependency graphs.
-- Added self-correcting circuit breakers, background job queues, and API rate limiting for resilience under concurrent load.
+- Built an agentic RAG pipeline that converts unstructured specs into DAG task-dependency graphs.
+- Implemented circuit breakers, async job queues, and token-bucket rate limiting to prevent cascading failures under concurrent load.
 
 ### Veritas
 *FastAPI, AsyncIO, Vision LLMs, Pydantic | Winner, Escape Da Vinci 2026*
 
-- Architected a microservice that verifies multimodal claims from parallel video, audio, and text within 15 seconds.
-- Prevented rate-limit failures with round-robin key rotation and exponential backoff.
+- Architected an async microservice verifying multimodal claims across parallel video, audio, and text streams in under 15s.
+- Built round-robin API key rotation with exponential backoff to sustain throughput against strict provider rate limits.
 
 ---
 
 ## Skills
 
 - **Languages:** Python, TypeScript, JavaScript, SQL, Bash, C++
-- **AI/ML:** YOLOv8, Computer Vision, RAG, LangChain, LLaMA-3, Generative AI, Prompt Engineering
+- **AI/ML:** YOLOv8, Computer Vision, RAG, LangChain, LLaMA-3, Generative AI
 - **Backend & Web:** FastAPI, Flask, Node.js, Express, React 19, Next.js, WebSockets, REST APIs
 - **Data:** PostgreSQL, SQLite, MongoDB, ChromaDB, FAISS
 - **DevOps & Systems:** Git/GitHub, Docker, Linux, CI/CD, GCP, Azure, Microservices, Edge Computing, TDD
