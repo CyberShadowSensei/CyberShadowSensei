@@ -1,73 +1,77 @@
-# SHRIYUKT GUPTA
-**Software Engineer — Systems, Automation & Edge AI**
+# Shriyukt Gupta
+
 Dehradun, India | +91 94120 47564 | shriyuktgupta@gmail.com | [GitHub](https://github.com/CyberShadowSensei) | [LinkedIn](https://linkedin.com/in/shriyukt)
 
 ---
 
-## PROFILE
-Systems-focused Software Engineer specializing in deploying AI to edge devices, closed-loop automation, and scalable full-stack applications. Proven track record of architecting hardware/software integrations, custom calibration systems, and patented solutions under strict deadlines. Adept at engineering robust, self-healing code across embedded, web, and cloud environments.
+## Education
+
+**Graphic Era (Deemed to be University)** — Dehradun, India
+Bachelor of Computer Applications (BCA) | *2023 – 2026*
 
 ---
 
-## TECHNICAL SKILLS
-* **Languages & Web:** JavaScript/TypeScript, Python, React, Next.js, Node.js, FastAPI, REST APIs, WebSockets
-* **AI/ML:** Computer Vision (YOLOv8, YOLOv8-cls), GenAI (LLaMA-3, Groq), RAG pipelines, Vector Search (FAISS, ChromaDB), Whisper STT, LangChain, LangGraph
-* **Systems & Edge:** Compute Module 4 (CM4), Seeed reTerminal, Raspberry Pi, ESP32, ROS2 & SLAM, I2C, GPIO, L298N drivers, Docker, Linux
-* **Tools & Data:** Git/GitHub, SQLite, SQL/NoSQL, CI/CD pipelines, shell scripting
+## Experience
 
----
+### Systems Engineer (previously Software Intern) | Hydroagrix AI
+*Dec 2025 – Present | Dehradun, India*
 
-## EXPERIENCE
-
-### Systems Engineer | Hydroagrix AI
-*2025 – Present*
-* **Closed-Loop Dosing Engine**: Engineered the PRANA-1 automated pH and EC controller on Raspberry Pi CM4 (reTerminal) and Grove Base HAT using direct I2C/GPIO control.
-* **Self-Learning Dosing**: Programmed a self-learning dosing algorithm that measures sensor deltas against mathematical predictions to dynamically calibrate pump flow rate models.
-* **Sensor Calibration**: Implemented piecewise linear calibrations and Nernst equation temperature compensation for analog pH and EC probe inputs.
-* **Telemetry & Automation**: Developed the Python backend and React frontend dashboard, enabling live telemetry updates over WebSockets and manual hardware overrides.
-* **Fault Tolerance**: Designed a 4-tier temperature sensor fallback chain (DS18B20 -> DHT22 + offset -> Manual -> 25°C default) preventing automated dosing loop failures.
-* **Edge AI Integration**: Deployed a YOLOv8 stage-detection model on-device to classify crop growth phases and monitor leaf coverage at 20 FPS.
+- Lead architecture for backend, ML, and edge deployment, working with cross-functional stakeholders to align development with business milestones.
+- Engineered and deployed an end-to-end autonomous AI-based hydroponic dosing system integrating custom hardware, embedded control software, and dosing algorithms, successfully field-tested in a live farm environment.
+- Built an ML dosing algorithm that recalculates chemical mass balances, saving 15 hours per week and improving accuracy by 25% (average error cut from 8% to 6% over 200 batches).
+- Deployed a quantized YOLOv8 crop classifier to Raspberry Pi through automated CI/CD pipelines, sustaining 20 FPS.
 
 ### Software Systems & Automation Intern | Vijit Law Firm
-*2024*
-* **Workflow Automation**: Built a relational SQL case database and document indexing pipeline, saving over 10 hours of manual administrative searching per week.
-* **Stakeholder Specs**: Translated administrative bottlenecks into clear technical specifications, designing intuitive dashboards for legal case tracking.
+*Aug 2024 – Oct 2024 | Lucknow, India (Hybrid)*
 
-### Robotics Bootcamp Lead & Mentor | TBI-GEU "Build Your Own Bot"
-*2026*
-* **Hands-on Mentorship**: Guided beginner teams through a 3-day hardware sprint, teaching integration of ROS, Arduino, and real-time sensor processing.
-* **100% Success Rate**: Mentored participants to build working, end-to-end autonomous fire-detecting and surveillance robot demos.
+- Designed a SQL database and automated indexing pipeline for case files, cutting data retrieval work by 10+ hours weekly.
+- Added full-text search and metadata extraction, accelerating legal discovery by 40% for 50+ professionals (10 to 6 minutes per query).
 
 ---
 
-## SELECTED PROJECTS
+## Projects
 
-### spectra — Smart Glasses for Accessibility
-* **On-Device Assistive CV**: Co-authored a wearable system providing real-time vision alerts and voice captions to assist visually- and hearing-impaired users.
-* **Hardware Optimization**: Built on an embedded single-board computer, optimizing the OS and writing a custom low-latency communication layer.
-* *Patent Published (2026, Indian Patent Application No. 202611011625)*
+### ContextAI (Multimodal RAG Pipeline)
+*FastAPI, ChromaDB, Ollama*
 
-### contextAI — Multimodal Memory Core
-* **Multimodal RAG**: Created a local-first second-brain application uniting Whisper STT, Moondream vision, and FAISS vector retrieval to index conversational history.
-* **Visual Graph**: Built a live knowledge-graph visualizer representing conceptual links between indexed memories.
+- Engineered an on-device multimodal RAG pipeline serving as the core intelligence layer for PMC (Personal Memory Core), enabling private semantic search and context retrieval across audio transcripts, visual data, and text.
+- Built FastAPI ingestion and vector-indexing workflows backed by ChromaDB and local Ollama models, eliminating external API dependencies to enforce full on-device data privacy.
+- Tuned embedding similarity thresholds, chunking strategies, and local LLM reasoning loops to improve retrieval precision and reduce hallucinations.
 
-### Project-Manager-AI-Agent — Autonomous Project Planner
-* **Agentic Orchestration**: Designed a task-planning agent that ingests project charters and source documents via RAG, analyzes health, and generates dependency-mapped plans.
-* *Winner of INNOVEX London Hackathon (2026)*
+### Spectra (Smart Glasses)
+*Node.js, Express, YOLOv8 | Patent Application Published*
 
-### nexus-ticket — Support Ticket Studio
-* **Intent Clustering**: Built an enterprise support dashboard clustering incoming tickets and auto-generating step-by-step SOPs via Ollama and Groq.
+- Built event-driven APIs for a wearable that provides low-latency object detection and live captions to visually and hearing-impaired users.
+- Integrated edge YOLOv8 inference with audio streaming, resolving concurrency bottlenecks without thermal throttling.
+
+### Project-Manager-AI-Agent
+*React, LangChain, LLaMA-3, MongoDB | 1st Place, INNOVEX 2026*
+
+- Built the backend of an agent that uses RAG to turn unstructured requirements into task dependency graphs.
+- Added self-correcting circuit breakers, background job queues, and API rate limiting for resilience under concurrent load.
+
+### Veritas
+*FastAPI, AsyncIO, Vision LLMs, Pydantic | Winner, Escape Da Vinci 2026*
+
+- Architected a microservice that verifies multimodal claims from parallel video, audio, and text within 15 seconds.
+- Prevented rate-limit failures with round-robin key rotation and exponential backoff.
 
 ---
 
-## ACHIEVEMENTS
-* **Patent Published (2026)**: Wearable Accessibility System with On-Device Processing for Hearing and Visual Assistance (App No. 202611011625).
-* **Winner**: Escape Da Vinci Hackathon (2026) – Built "Veritas," a multimodal deepfake detector in 24 hours.
-* **Winner**: INNOVEX Hackathon London (2026) – Shipped a live deployment of the Autonomous PM AI Agent.
-* **Selected Cohort Member**: IVI Ventures Cohort 3, ISB Hyderabad. Pitched smart-glasses venture directly to investors and CEO of Atal Incubation Centre.
-* **Top 15 Finalist**: TechSprint 48 & GraphETHon 2.0 (Rebuilt smart-glasses core on ESP32 during the event) & TechSprint 2025.
+## Skills
+
+- **Languages:** Python, TypeScript, JavaScript, SQL, Bash, C++
+- **AI/ML:** YOLOv8, Computer Vision, RAG, LangChain, LLaMA-3, Generative AI, Prompt Engineering
+- **Backend & Web:** FastAPI, Flask, Node.js, Express, React 19, Next.js, WebSockets, REST APIs
+- **Data:** PostgreSQL, SQLite, MongoDB, ChromaDB, FAISS
+- **DevOps & Systems:** Git/GitHub, Docker, Linux, CI/CD, GCP, Azure, Microservices, Edge Computing, TDD
+- **Hardware & Embedded:** Raspberry Pi 4/5, Seeed Studio reTerminal, ESP32, ESP8266, Arduino, ROS2, Sensor Integration, 3D Printing
 
 ---
 
-## EDUCATION
-* **Bachelor of Computer Applications (BCA)** | Graphic Era Deemed to be University | *2023 – 2026*
+## Leadership & Achievements
+
+- **Robotics Software Lead & Mentor (2026):** Led a 3-day sprint at TBI Build Your Own Bot Program, Graphic Era University on ROS, state machines, and sensor processing; mentored 15+ students to 100% prototype delivery.
+- **IVI Ventures Cohort 3 (ISB Hyderabad):** Selected to pitch proprietary AI architecture and admitted into the course.
+- **National Hackathon Finalist:** Finalist at Graph-E-Thon and TechSprint 48.
+- **Published Indian Patent:** Application No. 202611011625 for assistive smart glasses architecture.
